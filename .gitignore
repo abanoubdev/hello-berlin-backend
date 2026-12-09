@@ -1,0 +1,20 @@
+# Terraform / Terragrunt
+.terraform/
+.terragrunt-cache/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+.terraform.lock.hcl.bak
+# Secrets: never commit these
+*.tfvars
+.env
+.env.*
+# Node
+node_modules/
+coverage/
+dist/
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
