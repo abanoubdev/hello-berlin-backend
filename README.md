@@ -14,7 +14,7 @@ docs/      Notes and decisions
 | Step | What | Status |
 |------|------|--------|
 | 1 | Terraform/Terragrunt project + minimal VPC | written, not applied |
-| 2 | Secrets Manager + smallest RDS MySQL | |
+| 2 | Secrets Manager + smallest RDS MySQL | written, not applied |
 | 3 | Node.js service with `/health` endpoint (TDD, hexagonal) | |
 | 4 | Deploy the service on ECS Fargate | |
 | 5 | Load balancer, domain and HTTPS | |
